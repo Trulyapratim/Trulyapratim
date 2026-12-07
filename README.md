@@ -40,4 +40,4 @@ I'm building experience through small, reviewable contributions and documentatio
 ## 📫 Connect
 
 - GitHub: [Trulyapratim](https://github.com/Trulyapratim)
-- LinkedIn: Add your LinkedIn profile URL here
+- LinkedIn: https://www.linkedin.com/in/aman-prakash-sharma-253915259/
