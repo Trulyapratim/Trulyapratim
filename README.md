@@ -14,8 +14,6 @@ I primarily work with **Java, Spring Boot, and PostgreSQL**. I enjoy exploring b
 
 - **[RIFT – Money-Mulling Detection](https://github.com/Trulyapratim/Money-Mulling)** — A hackathon prototype exploring suspicious financial transaction networks through graph analysis and explainable risk signals.
 
-- **[Anveshka](https://github.com/Trulyapratim/Anveshka)** — A Java 21 and Spring Boot REST API for tracking learning goals with PostgreSQL.
-
 ## 🌱 Currently Exploring
 
 - Backend engineering with Java and Spring Boot.
