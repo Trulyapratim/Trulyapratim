@@ -1,41 +1,37 @@
 # Hi, I'm Aman Prakash Sharma 👋
 
-### B.Tech CSE Student @ PW Institute of Innovation | Java Backend Development | Applied AI
+I'm a second-year Computer Science student at **PW Institute of Innovation** and a core member of our tech club. I build Java backends with Spring Boot and PostgreSQL. I like problems where two requests arrive at the same time and both look valid.
 
-I'm a computer science student interested in building reliable backend systems and practical AI-powered applications.
+I'm open to **backend engineering internships** and open-source collaborations. [Connect on LinkedIn](https://www.linkedin.com/in/amanprakashsharma/)
 
-I primarily work with **Java, Spring Boot, and PostgreSQL**. I enjoy exploring backend architecture, API design, database relationships, transaction management, and automated testing.
+## Featured work
 
-## 🚀 Selected Projects
+### [TeamFlow](https://github.com/Trulyapratim/TeamFlow) · Java, Spring Boot, PostgreSQL, React
 
-- **[TeamFlow](https://github.com/Trulyapratim/TeamFlow)** — A Java 21, Spring Boot, and PostgreSQL backend for employee and project management. Focuses on REST APIs, relational associations, capacity-aware allocation, and transactional workflows. Authentication, frontend, and deployment are still in progress.
+What happens when two admins try to fill the last spot on a project? TeamFlow locks the relevant project rows and rechecks capacity before saving. If one assignment fails, the entire batch rolls back. I wrote integration tests against PostgreSQL to exercise both cases.
 
-- **[MathInk](https://github.com/Trulyapratim/MathInk)** — A teacher-assisted AI mathematical annotation system combining OCR, Whisper speech transcription, Gemini-assisted planning, and semantic rendering to generate annotated educational videos. Teacher review remains mandatory.
+[Dashboard and walkthrough](https://github.com/Trulyapratim/TeamFlow#teamflow) · [Concurrency and rollback tests](https://github.com/Trulyapratim/TeamFlow/blob/main/src/test/java/com/teamflow/allocation/integration/AllocationConfirmationIntegrationTest.java) · [Live demo (sign-in required)](https://teamflow-demo-urmr.onrender.com/)
 
-- **[RIFT – Money-Mulling Detection](https://github.com/Trulyapratim/Money-Mulling)** — A hackathon prototype exploring suspicious financial transaction networks through graph analysis and explainable risk signals.
+### [MathInk](https://github.com/Trulyapratim/MathInk) · Python, Whisper, Gemini, FFmpeg
 
-## 🌱 Currently Exploring
+MathInk turns a teacher's slide and narration into a video with timed mathematical annotations. The teacher reviews the proposed annotations before rendering the lesson.
 
-- Backend engineering with Java and Spring Boot.
-- API validation, database testing, and transaction safety.
-- Concurrency and reliable data management.
-- Open-source development and AI-powered educational tools.
+[Watch the demos](https://github.com/Trulyapratim/MathInk#demo-videos) · [Engineering decisions](https://github.com/Trulyapratim/MathInk/blob/main/pw_auto_annotator/docs/ENGINEERING_DECISIONS.md)
 
-## 🛠️ Technologies
+### [RIFT](https://github.com/Trulyapratim/Money-Mulling) · Java, Spring Boot, graph algorithms
 
-**Backend:** Java, Spring Boot, REST APIs, PostgreSQL
+This hackathon prototype represents accounts as nodes and transfers as directed edges. It flags patterns such as money returning to its starting account through several intermediaries.
 
-**Testing & Tools:** JUnit, Mockito, Maven, Git, GitHub
+[Explore the example](https://github.com/Trulyapratim/Money-Mulling) · [Cycle detection code](https://github.com/Trulyapratim/Money-Mulling/blob/main/src/main/java/com/rift/algorithms/CycleDetector.java)
 
-**Exploring:** Python, JavaScript, and applied AI
+## Open source
 
-## 🤝 Open Source
+I contribute to [OpenELIS Global](https://github.com/DIGI-UW/OpenELIS-Global-2), a laboratory information system. My [tests for alert lookup and active counts](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/5484) were merged in December 2026.
 
-I'm interested in contributing to Java projects, particularly API validation, database testing, and backend development.
+I also submitted fixes for [missing resource responses](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/5558) and [invalid birth dates in patient search](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/5769).
 
-I'm building experience through small, reviewable contributions and documentation improvements.
+## Tools I use
 
-## 📫 Connect
-
-- GitHub: [Trulyapratim](https://github.com/Trulyapratim)
-- LinkedIn: https://www.linkedin.com/in/aman-prakash-sharma-253915259/
+- **Backend** · Java, Spring Boot, Spring Security, PostgreSQL, Flyway
+- **Testing and delivery** · JUnit, Mockito, Testcontainers, Maven, Docker, GitHub Actions
+- **Interfaces and applied AI** · React, JavaScript, Python, OCR, Whisper
