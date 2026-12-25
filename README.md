@@ -1,14 +1,18 @@
 # Hi, I'm Aman Prakash Sharma 👋
 
-I'm a second-year Computer Science student at **PW Institute of Innovation** and a core member of our tech club. I build Java backends with Spring Boot and PostgreSQL. I like problems where two requests arrive at the same time and both look valid.
+**Java backend developer · Open-source contributor · B.Tech Computer Science, Class of 2029**
 
-I'm open to **backend engineering internships** and open-source collaborations. [Connect on LinkedIn](https://www.linkedin.com/in/amanprakashsharma/)
+I build backend systems with Java, Spring Boot and PostgreSQL. I'm a second-year student at **PW Institute of Innovation**, pursuing my B.Tech in Computer Science at **Medhavi Skills University**. As a core member of the PW IOI Tech Club, I lead sponsorship outreach.
+
+I'm open to **backend engineering internships** and collaborations on student workshops and hackathons. [Connect on LinkedIn](https://www.linkedin.com/in/amanprakashsharma/)
 
 ## Featured work
 
 ### [TeamFlow](https://github.com/Trulyapratim/TeamFlow) · Java, Spring Boot, PostgreSQL, React
 
-What happens when two admins try to fill the last spot on a project? TeamFlow locks the relevant project rows and rechecks capacity before saving. If one assignment fails, the entire batch rolls back. I wrote integration tests against PostgreSQL to exercise both cases.
+TeamFlow started as a midterm question. I built and deployed an app that lets admins review several project assignments and save them in one transaction.
+
+What happens when two admins try to fill the last spot? TeamFlow locks the project rows and rechecks capacity before saving. If one assignment fails, the entire batch rolls back. I wrote PostgreSQL integration tests for both scenarios.
 
 [Dashboard and walkthrough](https://github.com/Trulyapratim/TeamFlow#teamflow) · [Concurrency and rollback tests](https://github.com/Trulyapratim/TeamFlow/blob/main/src/test/java/com/teamflow/allocation/integration/AllocationConfirmationIntegrationTest.java) · [Live demo (sign-in required)](https://teamflow-demo-urmr.onrender.com/)
 
@@ -22,7 +26,7 @@ MathInk turns a teacher's slide and narration into a video with timed mathematic
 
 This hackathon prototype represents accounts as nodes and transfers as directed edges. It flags patterns such as money returning to its starting account through several intermediaries.
 
-[Explore the example](https://github.com/Trulyapratim/Money-Mulling) · [Cycle detection code](https://github.com/Trulyapratim/Money-Mulling/blob/main/src/main/java/com/rift/algorithms/CycleDetector.java)
+[Explore the example](https://github.com/Trulyapratim/Money-Mulling#example) · [Cycle detection code](https://github.com/Trulyapratim/Money-Mulling/blob/main/src/main/java/com/rift/algorithms/CycleDetector.java)
 
 ## Open source
 
