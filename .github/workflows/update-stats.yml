@@ -1,0 +1,42 @@
+name: Refresh profile activity
+
+on:
+  schedule:
+    - cron: '47 2 * * 0'  # Sunday at 08:17 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/generate_stats.py
+      - .github/workflows/update-stats.yml
+
+permissions:
+  contents: write
+  pull-requests: read
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'Trulyapratim/Trulyapratim' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Generate public PR summary
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/generate_stats.py
+      - name: Publish only a changed activity card
+        run: |
+          git add -- assets/activity.svg
+          if git diff --cached --quiet; then
+            echo "Activity is unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs: refresh public pull request counts" -- assets/activity.svg
+          git push origin HEAD:main

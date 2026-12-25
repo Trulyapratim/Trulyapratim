@@ -1,4 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="202" viewBox="0 0 1000 202" role="img" aria-label="20 public pull requests across 5 repositories as of 25 December 2026" font-family="Arial,Helvetica,sans-serif" fill="#f4f9ff"><title>20 public pull requests across 5 repositories as of 25 December 2026</title><rect width="490" height="202" rx="16" fill="#0a1c39"/><rect x="506" width="494" height="202" rx="16" fill="#0a1c39"/>
-<g font-size="22" font-weight="bold"><text x="26" y="40">20 public pull requests</text><text x="532" y="40">Where I contributed</text></g>
-<rect x="26" y="67" width="349" height="18" rx="5" fill="#67e5c5"/><text x="26" y="135" font-weight="bold" font-size="34" fill="#67e5c5">16</text><text x="26" y="168" fill="#d0def4" font-size="20">Merged</text><rect x="378" y="67" width="63" height="18" rx="5" fill="#508bff"/><text x="179" y="135" font-weight="bold" font-size="34" fill="#508bff">3</text><text x="179" y="168" fill="#d0def4" font-size="20">Open</text><rect x="444" y="67" width="19" height="18" rx="5" fill="#b5c7e9"/><text x="332" y="135" font-weight="bold" font-size="34" fill="#b5c7e9">1</text><text x="332" y="168" fill="#d0def4" font-size="20">Closed</text>
-<g transform="translate(532 76)"><text font-size="19">TeamFlow</text><rect x="165" y="-13" width="223" height="13" rx="5" fill="#193962"/><rect x="165" y="-13" width="223" height="13" rx="5" fill="#75cfff"/><text x="436" text-anchor="end" font-size="19">14</text></g><g transform="translate(532 109)"><text font-size="19">OpenELIS</text><rect x="165" y="-13" width="223" height="13" rx="5" fill="#193962"/><rect x="165" y="-13" width="47.785714285714285" height="13" rx="5" fill="#75cfff"/><text x="436" text-anchor="end" font-size="19">3</text></g><g transform="translate(532 142)"><text font-size="19">MathInk</text><rect x="165" y="-13" width="223" height="13" rx="5" fill="#193962"/><rect x="165" y="-13" width="15.928571428571429" height="13" rx="5" fill="#75cfff"/><text x="436" text-anchor="end" font-size="19">1</text></g><g transform="translate(532 175)"><text font-size="19">Workshop repos</text><rect x="165" y="-13" width="223" height="13" rx="5" fill="#193962"/><rect x="165" y="-13" width="31.857142857142858" height="13" rx="5" fill="#75cfff"/><text x="436" text-anchor="end" font-size="19">2</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="202" viewBox="0 0 1000 202" role="img" aria-labelledby="title desc" font-family="Arial,Helvetica,sans-serif" fill="#f4f9ff">
+<title id="title">20 public pull requests</title><desc id="desc">Merged 16, Open 3, Closed 1, TeamFlow 14, OpenELIS 3, MathInk 1, Other projects 2</desc>
+<rect width="490" height="202" rx="16" fill="#0a1c39"/>
+<rect x="506" width="494" height="202" rx="16" fill="#0a1c39"/>
+<g font-size="22" font-weight="bold">
+<text x="26" y="40">20 public pull requests</text>
+<text x="532" y="40">Where I contributed</text></g>
+<rect x="26" y="67" width="349" height="18" rx="5" fill="#67e5c5"/>
+<text x="26" y="135" font-weight="bold" font-size="34" fill="#67e5c5">16</text>
+<text x="26" y="168" fill="#d0def4" font-size="20">Merged</text>
+<rect x="378" y="67" width="63" height="18" rx="5" fill="#508bff"/>
+<text x="179" y="135" font-weight="bold" font-size="34" fill="#508bff">3</text>
+<text x="179" y="168" fill="#d0def4" font-size="20">Open</text>
+<rect x="444" y="67" width="19" height="18" rx="5" fill="#b5c7e9"/>
+<text x="332" y="135" font-weight="bold" font-size="34" fill="#b5c7e9">1</text>
+<text x="332" y="168" fill="#d0def4" font-size="20">Closed</text>
+<g transform="translate(532 76)"><text font-size="19">TeamFlow</text>
+<rect x="165" y="-13" width="223" height="13" rx="5" fill="#193962"/>
+<rect x="165" y="-13" width="223" height="13" rx="5" fill="#75cfff"/>
+<text x="440" text-anchor="end" font-size="19">14</text></g>
+<g transform="translate(532 109)"><text font-size="19">OpenELIS</text>
+<rect x="165" y="-13" width="223" height="13" rx="5" fill="#193962"/>
+<rect x="165" y="-13" width="48" height="13" rx="5" fill="#75cfff"/>
+<text x="440" text-anchor="end" font-size="19">3</text></g>
+<g transform="translate(532 142)"><text font-size="19">MathInk</text>
+<rect x="165" y="-13" width="223" height="13" rx="5" fill="#193962"/>
+<rect x="165" y="-13" width="16" height="13" rx="5" fill="#75cfff"/>
+<text x="440" text-anchor="end" font-size="19">1</text></g>
+<g transform="translate(532 175)"><text font-size="19">Other projects</text>
+<rect x="165" y="-13" width="223" height="13" rx="5" fill="#193962"/>
+<rect x="165" y="-13" width="32" height="13" rx="5" fill="#75cfff"/>
+<text x="440" text-anchor="end" font-size="19">2</text></g>
+</svg>
