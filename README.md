@@ -10,7 +10,7 @@ I'm open to **backend engineering internships** and collaborations on student wo
 
 ### [TeamFlow](https://github.com/Trulyapratim/TeamFlow) · Java, Spring Boot, PostgreSQL, React
 
-TeamFlow started as a midterm question. I built and deployed an app that lets admins review several project assignments and save them in one transaction.
+TeamFlow helps admins assign employees to projects without overbooking a team. I turned a midterm question into a deployed app that saves a batch of assignments in one transaction.
 
 What happens when two admins try to fill the last spot? TeamFlow locks the project rows and rechecks capacity before saving. If one assignment fails, the entire batch rolls back. I wrote PostgreSQL integration tests for both scenarios.
 
@@ -22,11 +22,16 @@ MathInk turns a teacher's slide and narration into a video with timed mathematic
 
 [Watch the demos](https://github.com/Trulyapratim/MathInk#demo-videos) · [Engineering decisions](https://github.com/Trulyapratim/MathInk/blob/main/pw_auto_annotator/docs/ENGINEERING_DECISIONS.md)
 
-### [RIFT](https://github.com/Trulyapratim/Money-Mulling) · Java, Spring Boot, graph algorithms
+### [RIFT (Money-Mulling)](https://github.com/Trulyapratim/Money-Mulling) · Java, Spring Boot, graph algorithms
 
-This hackathon prototype represents accounts as nodes and transfers as directed edges. It flags patterns such as money returning to its starting account through several intermediaries.
+I worked on this hackathon prototype to flag possible money muling patterns. It models transfers as directed edges between accounts and looks for cycles where money returns to its starting account.
 
 [Explore the example](https://github.com/Trulyapratim/Money-Mulling#example) · [Cycle detection code](https://github.com/Trulyapratim/Money-Mulling/blob/main/src/main/java/com/rift/algorithms/CycleDetector.java)
+
+## More projects
+
+- [Anveshka](https://github.com/Trulyapratim/Anveshka) · A Spring Boot API for tracking learning goals in PostgreSQL.
+- [Next.js Task Tracker](https://github.com/Trulyapratim/nextjs-task-tracker) · A React task manager that saves tasks in the browser.
 
 ## Open source
 
